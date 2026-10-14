@@ -25,3 +25,4 @@
 **Services**
 - [Gateway](Gateway)
 - [Hooks](Hooks)
+- [Widget](Widget)

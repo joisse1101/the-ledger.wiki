@@ -36,3 +36,4 @@ Requirements live in `openspec/specs/`, not here. Docs conventions are in [Codin
 **Services**
 - [Gateway](Gateway): LAN access through the Nginx container
 - [Hooks](Hooks): toast hooks, relay hook, scheduled-task scripts
+- [Widget](Widget): floating live-sessions widget, startup shortcut, process ownership
