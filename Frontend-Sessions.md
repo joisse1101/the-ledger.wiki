@@ -1,6 +1,6 @@
 # Frontend: sessions
 
-This page explains how the Live and All sessions pages are built, including the session detail dialog, delete and the tokens chart. Read it before changing them. A live session and Remote mode are defined in the [Glossary](Glossary.md#live-session).
+This page explains how the Live and All sessions pages are built, including the session detail dialog, delete and the tokens chart. Read it before changing them. A live session and Remote mode are defined in the [Glossary](Glossary#live-session).
 
 > Requirements live in `openspec/specs/web-dashboard/spec.md`, `openspec/specs/remote-session-control/spec.md`. This page describes how the code meets them, not what it must do.
 
@@ -8,7 +8,7 @@ This page explains how the Live and All sessions pages are built, including the 
 
 Live and All are separate pages. Each keeps its selection in the URL (`?session=<id>`), so a reload or a shared link reopens the selection.
 
-- `components/sessions/` holds the shared code.
+- `web/src/components/sessions/` holds the shared code.
 - `web/src/pages/LiveSessionsPage.tsx` is Live, at `/`.
 - `web/src/pages/SessionsPage.tsx` is All, at `/sessions`.
 

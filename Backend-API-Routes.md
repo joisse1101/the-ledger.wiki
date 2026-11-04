@@ -2,7 +2,7 @@
 
 This page lists every `/api/*` route the backend serves, and explains the app, its command line and the rules shared by all routes. Read it to learn what a route takes and returns, and which routes only a local request may use.
 
-A local request is one made from the machine running the app. The exact test is in [Security](Backend-Security.md).
+A local request is one made from the machine running the app. The exact test is in [Security](Backend-Security).
 
 ## The app
 
@@ -16,7 +16,7 @@ The form is `python -m app [--host] [--port] [--frontend-port] [--reload]`. The 
 
 It always binds loopback only now. `--frontend-port` only controls the printed frontend link.
 
-`--lan` is still recognized by the parser. `--lan` exits with an error that points at the gateway (`gateway/`) instead of binding `0.0.0.0`. The gateway container is the only thing that ever grants LAN access. See [Setup and run](Setup-And-Run.md).
+`--lan` is still recognized by the parser. `--lan` exits with an error that points at the gateway (`gateway/`) instead of binding `0.0.0.0`. The gateway container is the only thing that ever grants LAN access. See [Setup and run](Setup-And-Run).
 
 ### Reload (dev only)
 
@@ -36,7 +36,7 @@ The services raise the domain errors in `api/app/services/errors.py`. `api/app/r
 
 ### What it serves
 
-It serves `/api/*` only: no HTML, no static assets. The frontend is a wholly separate process. See [Frontend API layer](Frontend-Api-Layer.md). There is no static-file serving or SPA fallback here; that is `vite preview`'s job in `web/`.
+It serves `/api/*` only: no HTML, no static assets. The frontend is a wholly separate process. See [Frontend API layer](Frontend-Api-Layer). There is no static-file serving or SPA fallback here; that is `vite preview`'s job in `web/`.
 
 ## Middleware
 
@@ -94,7 +94,7 @@ The last two are visible to every client.
 
 Body is `{enabled}`. Local requests only: 403 otherwise, token or not. 404 unless the session is live. Returns `{auto_approve}`.
 
-Turning it on also approves the session's already-pending plain prompts. See [Live sessions and prompts](Backend-Live-Sessions-And-Prompts.md).
+Turning it on also approves the session's already-pending plain prompts. See [Live sessions and prompts](Backend-Live-Sessions-And-Prompts).
 
 #### `GET /api/sessions/{id}/pending-decision`
 
@@ -202,7 +202,7 @@ Every settings route is local requests only: 403 otherwise, token or not. The de
 
 Returns `{worktree_folders: [{path, built_in}], widget: {max_projects, afk_minutes, break_minutes}}`.
 
-- `worktree_folders` lists `.claude/worktrees` first (`built_in: true`), then the user's folders.
+- `worktree_folders` lists `.claude/worktrees` first (`built_in: true`), then the user's folders. <!-- docs-check: ignore -->
 - `max_projects` is how many projects the desktop widget's Ledger-button tooltip lists. It is 5 until set.
 - `afk_minutes` is how many minutes the widget's AFK switch stays on. It is 30 until set.
 - `break_minutes` is how many minutes of work pass before the widget's break window opens. It is 60 until set.
@@ -211,7 +211,7 @@ Returns `{worktree_folders: [{path, built_in}], widget: {max_projects, afk_minut
 
 Body is `{worktree_folders?: [...], widget?: {max_projects?: n, afk_minutes?: n, break_minutes?: n}}`. A part left out stays as it was. Local requests only.
 
-Everything is validated before anything is saved, so one bad value saves nothing. Each folder is normalised (`core/worktrees.normalize_folder`). These are a 422 whose `detail` says why:
+Everything is validated before anything is saved, so one bad value saves nothing. Each folder is normalised (`normalize_folder` in `api/app/core/worktrees.py`). These are a 422 whose `detail` says why:
 
 - an absolute path
 - a `.` or `..` part
@@ -220,7 +220,7 @@ Everything is validated before anything is saved, so one bad value saves nothing
 
 Each number has its own range check:
 
-- `max_projects` must be a whole number from 1 to 10 (`core/widget_settings.validate_max_projects`), else a 422 likewise.
+- `max_projects` must be a whole number from 1 to 10 (`validate_max_projects` in `api/app/core/widget_settings.py`), else a 422 likewise.
 - `afk_minutes` must be a whole number from 1 to 240 (`validate_afk_minutes`), else a 422.
 - `break_minutes` must be a whole number from 1 to 240 (`validate_break_minutes`), else a 422.
 
@@ -252,7 +252,7 @@ Every response, empty or not, also carries `available_ranges`. `available_ranges
 
 ### Helpers no longer used at startup
 
-`discover_ipv4()` finds the outbound interface with a UDP-connect trick, plus hostname resolution. `usable_ipv4` filters out loopback, link-local and unspecified addresses. It now feeds the sign-in address (see [Gateway](Gateway.md)).
+`discover_ipv4()` finds the outbound interface with a UDP-connect trick, plus hostname resolution. `usable_ipv4` filters out loopback, link-local and unspecified addresses. It now feeds the sign-in address (see [Gateway](Gateway)).
 
 `render_qr()` makes an ASCII QR via `qrcode`. It returns `None` if the package or the terminal's encoding cannot render it.
 

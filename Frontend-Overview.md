@@ -1,12 +1,12 @@
 # Frontend: overview
 
-This page explains how the Overview page and its charts are built. Read it before changing them. The same chart components also serve the Projects panel (see [Frontend projects](Frontend-Projects.md)).
+This page explains how the Overview page and its charts are built. Read it before changing them. The same chart components also serve the Projects panel (see [Frontend projects](Frontend-Projects)).
 
 > Requirements live in `openspec/specs/web-dashboard/spec.md`. This page describes how the code meets them, not what it must do.
 
 ## Where the code is
 
-- `components/overview/` holds the Overview components.
+- `web/src/components/overview/` holds the Overview components.
 - `web/src/pages/OverviewPage.tsx` is the page.
 
 ## Time range
