@@ -6,7 +6,7 @@ This page explains what the repo contains and where things live: the top-level f
 
 A dashboard for viewing your local Claude Code sessions and projects: Overview, Sessions (Live + All), Projects. It's an API-only FastAPI backend (`api/`) plus one React + Vite frontend (`web/`), built so a phone or other device on the same network can read it too, behind a shared access token.
 
-The backend and frontend run as two separate processes on two ports. The API never serves any HTML itself (see [Setup and run](Setup-And-Run)).
+The backend and frontend run as two separate processes on two ports. The API never serves any HTML itself (see [Setup and run](Contributing-Setup-And-Run)).
 
 ## Top-level folders
 
@@ -14,9 +14,9 @@ The repo has exactly six top-level folders: `scripts/` plus five self-contained 
 
 - `api/` is the backend: every Python module, its tests, `requirements*.txt`, `pyproject.toml`, and its own gitignored `.venv`/`.ledger`/`.history`.
 - `web/` is the frontend.
-- `gateway/` is the containerized Nginx reverse proxy that's the only thing granting other devices access. It has its own Dockerfile, Nginx config template, and compose file; see [Gateway](Gateway).
-- `hooks/` holds Claude Code toast hooks, plus dashboard-coupled scripts: a relay hook and the history-backup scheduled-task installer/uninstaller. See [Hooks](Hooks).
-- `widget/` is the Electron desktop widget: a floating, read-only live-sessions window with its own `package.json`, tests and startup scripts; see [Widget](Widget).
+- `gateway/` is the containerized Nginx reverse proxy that's the only thing granting other devices access. It has its own Dockerfile, Nginx config template, and compose file; see [Gateway](Services-Gateway).
+- `hooks/` holds Claude Code toast hooks, plus dashboard-coupled scripts: a relay hook and the history-backup scheduled-task installer/uninstaller. See [Hooks](Services-Hooks).
+- `widget/` is the Electron desktop widget: a floating, read-only live-sessions window with its own `package.json`, tests and startup scripts; see [Widget](Services-Widget).
 - `scripts/` is the shared PowerShell helper, `Ledger-Common.ps1`, dot-sourced by the start, install, widget and hook scripts. It also holds the docs tooling: `check_docs.py`, `build_wiki.py` and their tests in `scripts/tests/`. The helper runs nothing on its own.
 
 ## Root files
@@ -32,7 +32,13 @@ The start and stop scripts keep two gitignored state files:
 - `.ledger-run.json` holds the PIDs of what the start launched.
 - `.ledger-ports.json` holds the ports it chose.
 
-The three scripts are kept at root rather than inside any one service folder, since they're the tooling that spans all the services (see [Setup and run](Setup-And-Run)). Otherwise nothing at root runs on its own.
+The three scripts are kept at root rather than inside any one service folder, since they're the tooling that spans all the services (see [Setup and run](Contributing-Setup-And-Run)). Otherwise nothing at root runs on its own.
+
+## The wiki
+
+The docs in `wiki/` live in folders named for their section: `User-Guide/`, `Contributing/`, `Backend/`, `Frontend/`, `Services/` and `Ideas/`. `Home.md`, `Glossary.md` and `_Sidebar.md` sit directly in `wiki/`.
+
+`Home.md` and `_Sidebar.md` are handwritten, and `python scripts/check_docs.py` checks them: every page must be linked from both, and from the sidebar exactly once. The GitHub wiki has no folders, so the publish step names each page by its path with the folders joined by `-`. For example, `wiki/User-Guide/Widget.md` is published as `User-Guide-Widget`.
 
 ## Requirements
 
@@ -71,7 +77,7 @@ Treat the specs as the authoritative record of what a capability is required to 
 
 ### Config and dependency files
 
-- Root `.env.example` (committed) documents `BACKEND_PORT`/`FRONTEND_PORT`/`GATEWAY_PORT` in one place. Copy it to `.env` (gitignored) to override any of them; see [Setup and run](Setup-And-Run) for how each one is actually consumed.
+- Root `.env.example` (committed) documents `BACKEND_PORT`/`FRONTEND_PORT`/`GATEWAY_PORT` in one place. Copy it to `.env` (gitignored) to override any of them; see [Setup and run](Contributing-Setup-And-Run) for how each one is actually consumed.
 - `api/requirements.txt`: `fastapi`, `uvicorn`, `qrcode`, unpinned. `requirements-dev.txt` adds `pytest` and `httpx` (for FastAPI's `TestClient`).
 - `.github/dependabot.yml`: weekly (Monday) npm update PRs for `web/` and `widget/`, with minor and patch bumps grouped into one PR. `api/` is left out because its requirements are unpinned.
 - `web/package.json`: React 19, `@tanstack/react-query`, `react-router-dom` and `vega-embed` (dependencies); Vite, TypeScript, Vitest, Testing Library and jsdom (devDependencies). `npm run build` is `tsc --noEmit && vite build`, so a type error fails the build, not just lint. <!-- docs-check: ignore -->

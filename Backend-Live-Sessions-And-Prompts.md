@@ -36,7 +36,7 @@ The 45 and 55-minute limits are constants in `compact_grade`.
 
 ### Where prompts come from
 
-The prompts come from the optional relay hook. See [Hooks](Hooks). A `PermissionRequest` hook fires only when Claude Code is about to show a dialog. That is a tool-permission prompt or an `AskUserQuestion`. It runs alongside the terminal dialog, not in front of it.
+The prompts come from the optional relay hook. See [Hooks](Services-Hooks). A `PermissionRequest` hook fires only when Claude Code is about to show a dialog. That is a tool-permission prompt or an `AskUserQuestion`. It runs alongside the terminal dialog, not in front of it.
 
 It POSTs the prompt to `/api/sessions/{id}/decisions`. That route `register()`s the prompt, with an API-generated id, since Claude Code supplies none. It then awaits the prompt in `request_decision()`.
 

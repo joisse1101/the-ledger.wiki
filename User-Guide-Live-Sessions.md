@@ -23,7 +23,7 @@ A [live session](Glossary#live-session) is a session whose Claude Code process i
 
 ## Answer a prompt from the dashboard
 
-A [pending decision](Glossary#pending-decision) is a prompt a session is blocked on. This needs the [relay hook](Glossary#relay-hook) installed. See [Getting started](Guide-Getting-Started).
+A [pending decision](Glossary#pending-decision) is a prompt a session is blocked on. This needs the [relay hook](Glossary#relay-hook) installed. See [Getting started](User-Guide-Getting-Started).
 
 1. Look for a badge in the **Decision** column. It reads "Needs decision" followed by a tool name, or "Asking a question".
 2. Click the session's row. A control panel opens below the list, headed by the session's title.
@@ -53,7 +53,7 @@ The panel opens by itself when a session starts waiting on you.
 
 ## Remote mode
 
-The Remote mode switch and the **QR code** button sit above the list. See [Remote access](Guide-Remote-Access).
+The Remote mode switch and the **QR code** button sit above the list. See [Remote access](User-Guide-Remote-Access).
 
 ## Checked and unchecked
 
@@ -64,6 +64,6 @@ The Remote mode switch and the **QR code** button sit above the list. See [Remot
 
 ## More detail
 
-- [Frontend: Sessions](Frontend-Sessions) explains the page.
+- [Frontend: sessions page](Frontend-Sessions-Page) explains the page.
 - [Live sessions and prompts](Backend-Live-Sessions-And-Prompts) explains how the backend relays prompts.
 - `openspec/specs/remote-session-control/spec.md` and `openspec/specs/web-dashboard/spec.md` hold the requirements.

@@ -11,7 +11,7 @@ This page explains how to install, start and stop the Ledger, how its ports are 
 
 `Install-Ledger.ps1` offers each extra one at a time and says first what it does, what it changes on the machine and what declining means. It installs only what you accept. Accepting the widget shortcut also installs the widget's packages up front.
 
-Running it again updates what is installed in place and duplicates nothing. See [Hooks](Hooks) and [Widget](Widget) for the extras themselves.
+Running it again updates what is installed in place and duplicates nothing. See [Hooks](Services-Hooks) and [Widget](Services-Widget) for the extras themselves.
 
 Each extra has its own switch, and each takes `ask`, `yes` or `no`:
 
@@ -83,7 +83,7 @@ Two things are left alone. A backend already answering on the chosen port is reu
 
 `Stop-Ledger.ps1` stops exactly what the start launched. The backend, frontend and widget PIDs are recorded to the root `.ledger-run.json` (gitignored). A reused backend or already-running widget has no recorded PID, so it is left running. It also stops any gateway container, however it was started.
 
-The gateway is not part of the default start. It comes up through **Remote mode** (the switch in the Ledger or the widget; see [Gateway](Gateway)), or with `-Remote` here:
+The gateway is not part of the default start. It comes up through **Remote mode** (the switch in the Ledger or the widget; see [Gateway](Services-Gateway)), or with `-Remote` here:
 
 ```powershell
 .\Start-Ledger.ps1              # build mode (default) — matches normal local use

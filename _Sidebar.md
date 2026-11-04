@@ -1,35 +1,46 @@
-<!-- jois-init:docs begin -->
 - [Home](Home)
-- [Alert tiering ideas](Alert-Tiering-Ideas)
-- [Backend: API routes](Backend-API-Routes)
-- [Backend: data layer](Backend-Data-Layer)
-- [Backend: history store](Backend-History-Store)
-- [Backend: live sessions and prompts](Backend-Live-Sessions-And-Prompts)
-- [Backend: overview and query modules](Backend-Overview-And-Queries)
-- [Backend: security](Backend-Security)
-- [Coding standards](Coding-Standards)
-- [Frontend: API layer](Frontend-Api-Layer)
-- [Frontend: files](Frontend-Files)
-- [Frontend: overview](Frontend-Overview)
-- [Frontend: projects](Frontend-Projects)
-- [Frontend: sessions](Frontend-Sessions)
-- [Frontend: shared components](Frontend-Shared-Components)
-- [Frontend: shell and theme](Frontend-Shell-And-Theme)
-- [Gateway](Gateway)
 - [Glossary](Glossary)
-- [Guide: All sessions](Guide-All-Sessions)
-- [Guide: Files](Guide-Files)
-- [Guide: Getting started](Guide-Getting-Started)
-- [Guide: Live sessions](Guide-Live-Sessions)
-- [Guide: Notifications](Guide-Notifications)
-- [Guide: Overview](Guide-Overview)
-- [Guide: Projects](Guide-Projects)
-- [Guide: Remote access](Guide-Remote-Access)
-- [Guide: Settings](Guide-Settings)
-- [Guide: Desktop widget](Guide-Widget)
-- [Hooks](Hooks)
-- [Repository layout](Repository-Layout)
-- [Setup and run](Setup-And-Run)
-- [Testing](Testing)
-- [Widget](Widget)
-<!-- jois-init:docs end -->
+
+**User guide**
+
+- [Getting started](User-Guide-Getting-Started)
+- [Overview](User-Guide-Overview)
+- [Live sessions](User-Guide-Live-Sessions)
+- [All sessions](User-Guide-All-Sessions)
+- [Projects](User-Guide-Projects)
+- [Files](User-Guide-Files)
+- [Settings](User-Guide-Settings)
+- [Remote access](User-Guide-Remote-Access)
+- [Desktop widget](User-Guide-Widget)
+- [Notifications](User-Guide-Notifications)
+
+**Contributor docs**
+
+- Set up
+  - [Setup and run](Contributing-Setup-And-Run)
+  - [Testing](Contributing-Testing)
+  - [Repository layout](Contributing-Repository-Layout)
+  - [Coding standards](Contributing-Coding-Standards)
+- Backend
+  - [Data layer](Backend-Data-Layer)
+  - [History store](Backend-History-Store)
+  - [API routes](Backend-API-Routes)
+  - [Security](Backend-Security)
+  - [Live sessions and prompts](Backend-Live-Sessions-And-Prompts)
+  - [Stats and queries](Backend-Stats-And-Queries)
+- Frontend
+  - [API layer](Frontend-Api-Layer)
+  - [Shell and theme](Frontend-Shell-And-Theme)
+  - [Shared components](Frontend-Shared-Components)
+  - [Overview page](Frontend-Overview-Page)
+  - [Sessions page](Frontend-Sessions-Page)
+  - [Projects page](Frontend-Projects-Page)
+  - [Files page](Frontend-Files-Page)
+- Services
+  - [Gateway](Services-Gateway)
+  - [Hooks](Services-Hooks)
+  - [Widget](Services-Widget)
+
+**Ideas**
+
+- [Alert tiering](Ideas-Alert-Tiering)

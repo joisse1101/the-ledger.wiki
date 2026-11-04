@@ -6,7 +6,7 @@ This page explains the gateway, the Nginx container that lets another device on 
 
 ## What the gateway is
 
-The gateway is a containerized Nginx, started as its own third piece alongside the backend and frontend processes. See [Setup and run](Setup-And-Run) for those two. The backend and frontend never bind beyond loopback (the machine's own address, `127.0.0.1`), no matter what, so the gateway is the only thing that ever grants LAN access. The term is also in the [Glossary](Glossary#gateway).
+The gateway is a containerized Nginx, started as its own third piece alongside the backend and frontend processes. See [Setup and run](Contributing-Setup-And-Run) for those two. The backend and frontend never bind beyond loopback (the machine's own address, `127.0.0.1`), no matter what, so the gateway is the only thing that ever grants LAN access. The term is also in the [Glossary](Glossary#gateway).
 
 ### Requirements
 
@@ -44,7 +44,7 @@ Windows prompts to allow Docker or the gateway through the firewall the first ti
 
 ### Script details
 
-`Start-Gateway.ps1` loads the root `.env` (see [Setup and run](Setup-And-Run)). It then runs `docker compose up -d --build`. `Stop-Gateway.ps1` runs `docker compose down` and touches nothing else.
+`Start-Gateway.ps1` loads the root `.env` (see [Setup and run](Contributing-Setup-And-Run)). It then runs `docker compose up -d --build`. `Stop-Gateway.ps1` runs `docker compose down` and touches nothing else.
 
 ## Signing in from another device
 

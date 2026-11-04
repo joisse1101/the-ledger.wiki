@@ -28,11 +28,11 @@ Claude Code's compaction, which summarizes a long conversation to free context s
 
 ### Remote mode
 
-A switch that lets other devices on your network see and answer live sessions. Turning it on starts Docker, the frontend and the [gateway](#gateway), then shows a sign-in QR code. It is in memory only and turns itself off after 8 hours. See [Gateway](Gateway).
+A switch that lets other devices on your network see and answer live sessions. Turning it on starts Docker, the frontend and the [gateway](#gateway), then shows a sign-in QR code. It is in memory only and turns itself off after 8 hours. See [Gateway](Services-Gateway).
 
 ### Gateway
 
-The Nginx container that is the only way another device reaches the app. It serves HTTPS with a self-signed certificate. See [Gateway](Gateway).
+The Nginx container that is the only way another device reaches the app. It serves HTTPS with a self-signed certificate. See [Gateway](Services-Gateway).
 
 ### Access token
 
@@ -42,7 +42,7 @@ A secret that a remote device sends to prove it may use the API. It is made when
 
 ### Relay hook
 
-An optional Claude Code `PermissionRequest` hook that sends permission prompts to the backend. Without it, the dashboard cannot show or answer pending decisions. See [Hooks](Hooks).
+An optional Claude Code `PermissionRequest` hook that sends permission prompts to the backend. Without it, the dashboard cannot show or answer pending decisions. See [Hooks](Services-Hooks).
 
 ### History store
 

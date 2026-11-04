@@ -6,7 +6,7 @@ Open the dashboard on your phone or another computer on the same network, see li
 ## Before you begin
 
 - Install Docker Desktop on the PC. Remote mode needs it.
-- Start the Ledger. See [Getting started](Guide-Getting-Started).
+- Start the Ledger. See [Getting started](User-Guide-Getting-Started).
 - Use a network you trust. The connection uses a self-signed certificate. See the note below.
 
 ## Turn on Remote mode
@@ -34,9 +34,9 @@ If a device says "This device isn't signed in", Remote mode was turned off and o
 
 ## What you can do from the other device
 
-- See live sessions and answer their prompts. See [Live sessions](Guide-Live-Sessions).
+- See live sessions and answer their prompts. See [Live sessions](User-Guide-Live-Sessions).
 - Browse the Overview, Manage Sessions and Manage Projects pages.
-- Use **Files** to send and fetch files. See [Files](Guide-Files).
+- Use **Files** to send and fetch files. See [Files](User-Guide-Files).
 
 You cannot delete sessions, projects or files, change Remote mode, open Settings or see the sign-in code. Those work only on the PC.
 
@@ -53,11 +53,11 @@ The warning appears because the address is a local network address, which has no
 
 - Checked: control names and messages above against `RemoteModeControl.tsx`, `RemoteQrDialog.tsx`, `ServerBanner.tsx` and `Nav.tsx`.
 - Checked: the sign-in, token and local-only behaviour against `openspec/specs/network-access/spec.md` and `openspec/specs/remote-session-control/spec.md`.
-- Unchecked: the first-time Windows firewall prompt for Docker. [Gateway](Gateway) says to allow it on Private networks, and it was not seen here.
+- Unchecked: the first-time Windows firewall prompt for Docker. [Gateway](Services-Gateway) says to allow it on Private networks, and it was not seen here.
 - Unchecked: scanning with a real phone.
 
 ## More detail
 
-- [Gateway](Gateway) explains the container, the certificate and the ports.
+- [Gateway](Services-Gateway) explains the container, the certificate and the ports.
 - [Security](Backend-Security) explains how the token is checked.
 - `openspec/specs/network-access/spec.md` and `openspec/specs/remote-session-control/spec.md` hold the requirements, including how long Remote mode lasts.

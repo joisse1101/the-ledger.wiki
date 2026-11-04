@@ -56,5 +56,5 @@ Only a browser on the PC that runs the Ledger shows this control. A live session
 
 ## More detail
 
-- [Frontend: Sessions](Frontend-Sessions) explains how the page is built.
+- [Frontend: sessions page](Frontend-Sessions-Page) explains how the page is built.
 - `openspec/specs/web-dashboard/spec.md` holds the requirements.

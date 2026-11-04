@@ -1,4 +1,4 @@
-# Frontend: sessions
+# Frontend: sessions page
 
 This page explains how the Live and All sessions pages are built, including the session detail dialog, delete and the tokens chart. Read it before changing them. A live session and Remote mode are defined in the [Glossary](Glossary#live-session).
 

@@ -16,7 +16,7 @@ The form is `python -m app [--host] [--port] [--frontend-port] [--reload]`. The 
 
 It always binds loopback only now. `--frontend-port` only controls the printed frontend link.
 
-`--lan` is still recognized by the parser. `--lan` exits with an error that points at the gateway (`gateway/`) instead of binding `0.0.0.0`. The gateway container is the only thing that ever grants LAN access. See [Setup and run](Setup-And-Run).
+`--lan` is still recognized by the parser. `--lan` exits with an error that points at the gateway (`gateway/`) instead of binding `0.0.0.0`. The gateway container is the only thing that ever grants LAN access. See [Setup and run](Contributing-Setup-And-Run).
 
 ### Reload (dev only)
 
@@ -252,7 +252,7 @@ Every response, empty or not, also carries `available_ranges`. `available_ranges
 
 ### Helpers no longer used at startup
 
-`discover_ipv4()` finds the outbound interface with a UDP-connect trick, plus hostname resolution. `usable_ipv4` filters out loopback, link-local and unspecified addresses. It now feeds the sign-in address (see [Gateway](Gateway)).
+`discover_ipv4()` finds the outbound interface with a UDP-connect trick, plus hostname resolution. `usable_ipv4` filters out loopback, link-local and unspecified addresses. It now feeds the sign-in address (see [Gateway](Services-Gateway)).
 
 `render_qr()` makes an ASCII QR via `qrcode`. It returns `None` if the package or the terminal's encoding cannot render it.
 

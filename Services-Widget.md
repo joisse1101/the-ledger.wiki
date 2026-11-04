@@ -151,7 +151,7 @@ That window is in `widget/src/main/tooltipWindow.ts`. It is frameless, unfocusab
 
 ## AFK button
 
-AFK means away from keyboard. The header has an "AFK" switch for the session chimes (see [Hooks](Hooks)).
+AFK means away from keyboard. The header has an "AFK" switch for the session chimes (see [Hooks](Services-Hooks)).
 
 ### What it looks like and does
 
@@ -318,5 +318,5 @@ A transparent frameless window may not be resizable by dragging on Windows.
 
 ## Related pages
 
-- [Testing](Testing) covers the suites.
-- [Hooks](Hooks) covers the toast the click action mirrors.
+- [Testing](Contributing-Testing) covers the suites.
+- [Hooks](Services-Hooks) covers the toast the click action mirrors.

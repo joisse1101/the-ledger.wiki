@@ -1,4 +1,4 @@
-# Frontend: files
+# Frontend: files page
 
 This page explains how the Files page is built: the file-drop folder on the PC, with upload, download and delete. Read it before changing them. Remote mode is defined in the [Glossary](Glossary#remote-mode).
 
