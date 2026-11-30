@@ -18,6 +18,7 @@ Start here to use the dashboard. Each page gives numbered steps for one task.
 - [All sessions](User-Guide-All-Sessions): search, filter, sort, open and delete past sessions
 - [Projects](User-Guide-Projects): browse projects, open their charts, delete one
 - [Files](User-Guide-Files): move files between the PC and another device
+- [Terminals](User-Guide-Terminals): start Claude Code sessions in the browser, pair a phone
 - [Settings](User-Guide-Settings): worktree grouping and widget behavior
 - [Remote access](User-Guide-Remote-Access): open the dashboard from a phone or another computer
 - [Desktop widget](User-Guide-Widget): floating live-sessions window and break timer
@@ -53,6 +54,7 @@ Docs conventions are in [Coding standards](Contributing-Coding-Standards).
 - [Sessions page](Frontend-Sessions-Page): Live and All pages, dialogs, prompts
 - [Projects page](Frontend-Projects-Page): project list, detail panel, delete
 - [Files page](Frontend-Files-Page): file-drop page, upload, single-use download links
+- [Terminals pages](Frontend-Terminals-Page): session list, terminal view, devices tab, device proofs
 
 ### Services
 
