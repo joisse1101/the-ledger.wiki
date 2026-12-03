@@ -19,6 +19,7 @@
 
 - Set up
   - [Setup and run](Contributing-Setup-And-Run)
+  - [Install and release](Contributing-Install-And-Release)
   - [Testing](Contributing-Testing)
   - [Repository layout](Contributing-Repository-Layout)
   - [Coding standards](Contributing-Coding-Standards)
