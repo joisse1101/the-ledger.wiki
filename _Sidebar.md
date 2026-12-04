@@ -12,6 +12,7 @@
 - [Terminals](User-Guide-Terminals)
 - [Settings](User-Guide-Settings)
 - [Remote access](User-Guide-Remote-Access)
+- [MCP server](User-Guide-MCP-Server)
 - [Desktop widget](User-Guide-Widget)
 - [Notifications](User-Guide-Notifications)
 
@@ -30,6 +31,7 @@
   - [Security](Backend-Security)
   - [Live sessions and prompts](Backend-Live-Sessions-And-Prompts)
   - [Stats and queries](Backend-Stats-And-Queries)
+  - [MCP server](Backend-MCP-Server)
 - Frontend
   - [API layer](Frontend-Api-Layer)
   - [Shell and theme](Frontend-Shell-And-Theme)
