@@ -32,6 +32,7 @@
   - [Live sessions and prompts](Backend-Live-Sessions-And-Prompts)
   - [Stats and queries](Backend-Stats-And-Queries)
   - [MCP server](Backend-MCP-Server)
+  - [Logging](Backend-Logging)
 - Frontend
   - [API layer](Frontend-Api-Layer)
   - [Shell and theme](Frontend-Shell-And-Theme)
