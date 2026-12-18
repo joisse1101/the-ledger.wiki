@@ -32,7 +32,7 @@ A session is one conversation with Claude Code. See [Glossary](Glossary#session)
 
 ## Resume a session in Terminals
 
-The **Actions** column appears on the PC, and on another device once it is paired. It is not on a phone: use [Terminals](User-Guide-Terminals) there.
+The **Actions** column appears on the PC, and on another device once it is paired. It is not on a phone: use [Terminals](User-Guide-Navigating-The-Ledger-Terminals) there.
 
 1. Click the play icon on a row to resume that session in Terminals. Its conversation opens.
 2. If the session still runs in a terminal of your own, a window guides you: exit Claude Code there (type `/exit`, or press `Ctrl+C` twice). The window notices within a few seconds, then **Resume in Ledger** turns on. **Check again** looks at once. **Cancel** changes nothing.

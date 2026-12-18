@@ -7,7 +7,7 @@ MCP (Model Context Protocol) is the standard way Claude Code connects to a tool 
 
 - Install [Claude Code](https://docs.claude.com/en/docs/claude-code) on the machine you will ask from.
 - Start the Ledger on the PC. See [Getting started](User-Guide-Getting-Started). The MCP server runs whenever the backend runs, with no extra step.
-- For another device only: install Docker Desktop on the PC and read [Remote access](User-Guide-Remote-Access). Another device also needs Remote mode on and an MCP key.
+- For another device only: install Docker Desktop on the PC and read [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access). Another device also needs Remote mode on and an MCP key.
 
 ## Connect Claude Code on this PC
 
@@ -45,10 +45,10 @@ Each copy answers only from its own data, so the stable copy and a dev copy can 
 
 This needs three things: a key, Remote mode and a trusted certificate. The key opens only `/api/mcp`, and only while Remote mode is on.
 
-1. On the PC, open **Settings** and find **MCP keys**. See [Settings](User-Guide-Settings).
+1. On the PC, open **Settings** and find **MCP keys**. See [Settings](User-Guide-Navigating-The-Ledger-Settings).
 2. Type a name such as `laptop` in **Key name** and click **Create key**.
 3. Leave the window open. It shows the key and the command once. Do not close it yet.
-4. Turn on Remote mode on the PC. See [Remote access](User-Guide-Remote-Access). If it was off when you made the key, the command shows a placeholder address, so make the key again after turning it on, or fix the address by hand.
+4. Turn on Remote mode on the PC. See [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access). If it was off when you made the key, the command shows a placeholder address, so make the key again after turning it on, or fix the address by hand.
 5. Get the gateway's certificate onto the other device and tell Claude Code to trust it. See [Trust the certificate](#trust-the-certificate) below.
 6. Click **Copy** beside the command, run it on the other device, then click **Done** on the PC.
 
@@ -143,7 +143,7 @@ If the error then says the certificate's name or address does not match, that is
 
 ## More detail
 
-- [Settings](User-Guide-Settings) covers making and revoking keys.
-- [Remote access](User-Guide-Remote-Access) covers Remote mode and the certificate warning in the browser.
+- [Settings](User-Guide-Navigating-The-Ledger-Settings) covers making and revoking keys.
+- [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access) covers Remote mode and the certificate warning in the browser.
 - [MCP server (backend)](Backend-MCP-Server) explains the tools and how keys are stored.
 - [Security](Backend-Security#the-mcp-endpoint) explains who may call the endpoint.

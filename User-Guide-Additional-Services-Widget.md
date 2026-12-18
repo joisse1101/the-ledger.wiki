@@ -13,7 +13,7 @@ The widget runs on Windows only. It talks to the Ledger on your PC and nothing e
 ## Read the list
 
 1. Look at the top bar. It shows a summary of the live sessions.
-2. Read one row per session, with its project and branch, and its context size. See [Live sessions](User-Guide-Live-Sessions) for what context means.
+2. Read one row per session, with its project and branch, and its context size. See [Live sessions](User-Guide-Navigating-The-Ledger-Live-Sessions) for what context means.
 3. Read a number such as `+2.1k` and an arrow as how much the context grew or shrank since the last response.
 4. Read `--` as "not known".
 5. Read a coloured dot at the left of a row as the compact grade: green is fine, amber is "should compact", red is "needs compact". A hollow dot means the session is idle. See [Compact](Glossary#compact).
@@ -26,7 +26,7 @@ The widget runs on Windows only. It talks to the Ledger on your PC and nothing e
 2. Click the **Auto** button at the end of a row to turn [auto-approve](Glossary#auto-approve) on or off for that session. It appears only after the dashboard has seen a relayed prompt.
 3. Click **Remote** to turn [Remote mode](Glossary#remote-mode) on or off. Hover it while it is on to see the sign-in QR code, the address and the time left.
 4. Click **More** (⋯) to open a small menu under the widget. Click **More** again, or anywhere else, to close it.
-5. In the menu, click **AFK** to make the chime sounds play even while you use the PC. See [Notifications](User-Guide-Notifications). The item shows only when the chime hooks are installed, and the break countdown looks dimmed while AFK is on.
+5. In the menu, click **AFK** to make the chime sounds play even while you use the PC. See [Notifications](User-Guide-Additional-Services-Notifications). The item shows only when the chime hooks are installed, and the break countdown looks dimmed while AFK is on.
 6. In the menu, use **−** and **+** next to **Opacity** to make the window's background more or less see-through, 10% a click. Text stays solid.
 7. In the menu, click **Open the Ledger** to open the dashboard. Hover it to see your GitHub projects with open issue and pull request counts.
 8. In the menu, click **…I'm WORKING 😰** for a joke usage-limits window. Its numbers are made up and it sends nothing anywhere. Drag its bars, press **Reset for free** for a new message, and close it with ×.
@@ -45,7 +45,7 @@ The widget runs on Windows only. It talks to the Ledger on your PC and nothing e
 7. Click **Close** to finish. The count starts again from zero.
 8. If there are no workouts, the window says so and only **Close** works.
 
-To change the break length, or to add your own workout videos and images, see [Settings](User-Guide-Settings).
+To change the break length, or to add your own workout videos and images, see [Settings](User-Guide-Navigating-The-Ledger-Settings).
 
 ## Checked and unchecked
 

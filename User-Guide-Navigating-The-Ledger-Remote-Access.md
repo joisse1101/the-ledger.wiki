@@ -42,13 +42,13 @@ The choice resets to Tailscale each time you open the window. The certificate wa
 
 ## What you can do from the other device
 
-- See live sessions and answer their prompts. See [Live sessions](User-Guide-Live-Sessions).
+- See live sessions and answer their prompts. See [Live sessions](User-Guide-Navigating-The-Ledger-Live-Sessions).
 - Browse the Overview, Manage Sessions and Manage Projects pages.
-- Use **Files** to send and fetch files. See [Files](User-Guide-Files).
+- Use **Files** to send and fetch files. See [Files](User-Guide-Navigating-The-Ledger-Files).
 
 You cannot delete sessions, projects or files, change Remote mode, open Settings or see the sign-in code. Those work only on the PC.
 
-To let Claude Code on the other device read your sessions, use an MCP key instead of the sign-in code. See [MCP server](User-Guide-MCP-Server).
+To let Claude Code on the other device read your sessions, use an MCP key instead of the sign-in code. See [MCP server](User-Guide-Additional-Services-MCP-Server).
 
 ## Turn it off
 

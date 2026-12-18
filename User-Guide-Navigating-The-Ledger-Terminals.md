@@ -1,7 +1,7 @@
 # Guide: Terminals
 
 Start Claude Code sessions from the dashboard and use them in the browser, on the PC or on a paired phone. A session keeps running when you close the page.
-The Terminals entry is always there on the PC. On another device it appears only while [Remote mode](Glossary#remote-mode) is on. See [Remote access](User-Guide-Remote-Access) to turn it on.
+The Terminals entry is always there on the PC. On another device it appears only while [Remote mode](Glossary#remote-mode) is on. See [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access) to turn it on.
 
 ## Start a session
 
@@ -65,7 +65,7 @@ Resume works only for sessions in your listed projects and their worktrees. The 
 
 A device other than the PC must be paired once before it can use terminals. Only the PC can approve it.
 
-1. Turn on Remote mode on the PC and sign in on the other device. See [Remote access](User-Guide-Remote-Access).
+1. Turn on Remote mode on the PC and sign in on the other device. See [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access).
 2. On the other device, open **Terminals**, then **Devices**.
 3. Type a name for the device and click **Request pairing**. The device shows a six-character code.
 4. On the PC, open **Terminals**, then **Devices**.

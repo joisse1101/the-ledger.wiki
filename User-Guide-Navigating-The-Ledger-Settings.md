@@ -55,7 +55,7 @@ The list starts with `.scratch`, and unlike the worktree entry it can be removed
 
 ## Choose how long AFK stays on
 
-AFK is a widget switch that makes the chime sounds play even while you are at the keyboard. See [Notifications](User-Guide-Notifications).
+AFK is a widget switch that makes the chime sounds play even while you are at the keyboard. See [Notifications](User-Guide-Additional-Services-Notifications).
 
 1. Enter a number in **AFK minutes (1 to 240)**.
 2. Click **Save**. Its button is named "Save AFK minutes".
@@ -66,7 +66,7 @@ AFK is a widget switch that makes the chime sounds play even while you are at th
 1. Find the **Break workouts** section.
 2. Enter a number in **Break minutes (1 to 240)**.
 3. Click **Save**. Its button is named "Save break minutes".
-4. Wait about 30 seconds for the widget to pick it up. See [Desktop widget](User-Guide-Widget).
+4. Wait about 30 seconds for the widget to pick it up. See [Desktop widget](User-Guide-Additional-Services-Widget).
 
 ## Add your own workouts
 
@@ -87,7 +87,7 @@ An MCP key lets an MCP client on another device read your sessions through the g
 5. Run the command on the other device. It needs Remote mode on and a device that trusts the gateway's certificate.
 6. Click **Done**. The key can no longer be shown.
 
-See [MCP server](User-Guide-MCP-Server) for connecting Claude Code, trusting the certificate and what to ask.
+See [MCP server](User-Guide-Additional-Services-MCP-Server) for connecting Claude Code, trusting the certificate and what to ask.
 
 ## Revoke an MCP key
 

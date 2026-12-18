@@ -53,7 +53,7 @@ The panel opens by itself when a session starts waiting on you.
 
 ## Remote mode
 
-The Remote mode switch and the **QR code** button sit above the list. See [Remote access](User-Guide-Remote-Access).
+The Remote mode switch and the **QR code** button sit above the list. See [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access).
 
 ## Checked and unchecked
 

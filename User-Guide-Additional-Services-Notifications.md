@@ -34,11 +34,11 @@ Both edit your Claude Code settings file. The toast hooks also register a protoc
 
 AFK makes chimes play even while you are at the keyboard, for example when you sit nearby but are not working.
 
-1. Open the desktop widget. See [Desktop widget](User-Guide-Widget).
+1. Open the desktop widget. See [Desktop widget](User-Guide-Additional-Services-Widget).
 2. Click **AFK** in its top bar. It shows only when the chime hooks are installed.
 3. Read a green dot as on and a grey dot as off.
 4. Wait for it to turn itself off, or click it again.
-5. To change how long it stays on, use **AFK minutes** in [Settings](User-Guide-Settings).
+5. To change how long it stays on, use **AFK minutes** in [Settings](User-Guide-Navigating-The-Ledger-Settings).
 6. Know that the break timer pauses while AFK is on.
 
 ## If the two sounds seem alike

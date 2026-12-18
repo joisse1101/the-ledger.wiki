@@ -26,8 +26,8 @@ The check is a script the toolkit installs. Without the toolkit (or with a versi
 ## Open a project's charts
 
 1. Click a project's row. Its panel opens directly below the row.
-2. Pick a time range with the same buttons as the [Overview](User-Guide-Overview). A range with nothing in it is disabled.
-3. Read the charts. They group sessions by work stream. A work stream is a worktree (shown as `wt <name>`, a worktree being a separate working copy of one repository), a scratch run (shown as `scratch <name>`, a throwaway run in a folder such as `.scratch`) or else the git branch. A scratch run never merges with a worktree or a branch of the same name. See [Settings](User-Guide-Settings) to make the Ledger count worktree folders and scratch folders under their repository.
+2. Pick a time range with the same buttons as the [Overview](User-Guide-Navigating-The-Ledger-Overview). A range with nothing in it is disabled.
+3. Read the charts. They group sessions by work stream. A work stream is a worktree (shown as `wt <name>`, a worktree being a separate working copy of one repository), a scratch run (shown as `scratch <name>`, a throwaway run in a folder such as `.scratch`) or else the git branch. A scratch run never merges with a worktree or a branch of the same name. See [Settings](User-Guide-Navigating-The-Ledger-Settings) to make the Ledger count worktree folders and scratch folders under their repository.
 4. Click the row again to close the panel. You can open several panels at once.
 5. Copy the page address to reopen the same panels later. Which panels are open is kept in the address.
 
