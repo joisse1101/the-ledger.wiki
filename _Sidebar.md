@@ -50,3 +50,4 @@
 **Ideas**
 
 - [Alert tiering](Ideas-Alert-Tiering)
+- [Writing the docs](Writing-The-Docs)

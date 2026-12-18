@@ -69,3 +69,4 @@ Docs conventions are in [Coding standards](Contributing-Coding-Standards).
 ## Ideas
 
 - [Alert tiering](Ideas-Alert-Tiering): parked plan for sorting alerts by urgency
+- [Writing the docs](Writing-The-Docs): page kinds, audience, readability rules, glossary and certainty labels
