@@ -10,62 +10,69 @@ It shows Overview, Sessions (Live and All), and Projects. It is an API-only Fast
 
 ## User guide
 
+- [Getting started](user-guide-Getting-Started): install, start, open the dashboard, sign in
+
+### Navigating the ledger
+
+- [Overview](user-guide-navigating-the-ledger-Overview): counts, time, cost, tokens and working hours across projects
+- [Live sessions](user-guide-navigating-the-ledger-Live-Sessions): see running sessions, answer a prompt, auto-approve, compact badges
+- [All sessions](user-guide-navigating-the-ledger-All-Sessions): search, filter, sort, open and delete past sessions
+- [Projects](user-guide-navigating-the-ledger-Projects): browse projects, open their charts, delete one
+- [Files](user-guide-navigating-the-ledger-Files): move files between the PC and another device
+- [Terminals](user-guide-navigating-the-ledger-Terminals): start Claude Code sessions in the browser, pair a phone
+- [Settings](user-guide-navigating-the-ledger-Settings): worktree grouping and widget behavior
+- [Remote access](user-guide-navigating-the-ledger-Remote-Access): open the dashboard from a phone or another computer
+
 Start here to use the dashboard. Each page gives numbered steps for one task.
 
-- [Getting started](User-Guide-Getting-Started): install, start, open the dashboard, sign in
-- [Overview](User-Guide-Navigating-The-Ledger-Overview): counts, time, cost, tokens and working hours across projects
-- [Live sessions](User-Guide-Navigating-The-Ledger-Live-Sessions): see running sessions, answer a prompt, auto-approve, compact badges
-- [All sessions](User-Guide-Navigating-The-Ledger-All-Sessions): search, filter, sort, open and delete past sessions
-- [Projects](User-Guide-Navigating-The-Ledger-Projects): browse projects, open their charts, delete one
-- [Files](User-Guide-Navigating-The-Ledger-Files): move files between the PC and another device
-- [Terminals](User-Guide-Navigating-The-Ledger-Terminals): start Claude Code sessions in the browser, pair a phone
-- [Settings](User-Guide-Navigating-The-Ledger-Settings): worktree grouping and widget behavior
-- [Remote access](User-Guide-Navigating-The-Ledger-Remote-Access): open the dashboard from a phone or another computer
-- [MCP server](User-Guide-Additional-Services-MCP-Server): let Claude Code ask the Ledger about your sessions, here or from another device
-- [Desktop widget](User-Guide-Additional-Services-Widget): floating live-sessions window and break timer
-- [Notifications](User-Guide-Additional-Services-Notifications): toasts and chimes when a session finishes or needs you
+### Additional services
+
+- [MCP server](user-guide-additional-services-MCP-Server): let Claude Code ask the Ledger about your sessions, here or from another device
+- [Desktop widget](user-guide-additional-services-Widget): floating live-sessions window and break timer
+- [Notifications](user-guide-additional-services-Notifications): toasts and chimes when a session finishes or needs you
+
+## Contributing
+
+- [Setup and run](contributing-Setup-And-Run): install, start, ports, history backup task
+- [Install and release](contributing-Install-And-Release): the release package, tagging a release, downloading a pull request build
+- [Testing](contributing-Testing): running the Python and frontend suites
+- [Repository layout](contributing-Repository-Layout): folders, gitignored state, OpenSpec, how the wiki is organized
+- [Coding standards](contributing-Coding-Standards): what "human-understandable" means here
+
+### Backend
+
+- [Data layer](contributing-backend-Data-Layer): SQLite snapshot, projects, transcripts, live sessions, context
+- [History store](contributing-backend-History-Store): durable history and the backup script
+- [API routes](contributing-backend-API-Routes): the route table and server startup
+- [Security](contributing-backend-Security): access token, local vs. remote, CSRF header
+- [Live sessions and prompts](contributing-backend-Live-Sessions-And-Prompts): live snapshot, pending decisions, Remote mode
+- [Stats and queries](contributing-backend-Stats-And-Queries): aggregation and filter/sort modules
+- [MCP server](contributing-backend-MCP-Server): the `/api/mcp` endpoint, its tools, the message reader, MCP keys
+- [Logging](contributing-backend-Logging): the log record, the request ID, `log_event`, redaction
+
+### Frontend
+
+- [API layer](contributing-frontend-Api-Layer): stack, sign-in token, fetch client, query hooks
+- [Shell and theme](contributing-frontend-Shell-And-Theme): app shell, viewport classes, theme tokens, local-only Settings page
+- [Shared components](contributing-frontend-Shared-Components): responsive list, ButtonSelector, ConfirmDialog, formatting
+- [Overview page](contributing-frontend-Overview-Page): charts and summary stats
+- [Sessions page](contributing-frontend-Sessions-Page): Live and All pages, dialogs, prompts
+- [Projects page](contributing-frontend-Projects-Page): project list, detail panel, delete
+- [Files page](contributing-frontend-Files-Page): file-drop page, upload, single-use download links
+- [Terminals pages](contributing-frontend-Terminals-Page): session list, terminal view, devices tab, device proofs
+
+### Services
+
+- [Gateway](contributing-services-Gateway): LAN access through the Nginx container
+- [Hooks](contributing-services-Hooks): toast hooks, relay hook, scheduled-task scripts
+- [Widget](contributing-services-Widget): floating live-sessions widget, startup shortcut, process ownership
 
 ## Contributor pages
 
 Read these to change the code. Requirements live in `openspec/specs/`, not here.
-Docs conventions are in [Coding standards](Contributing-Coding-Standards).
-
-### Set up
-
-- [Setup and run](Contributing-Setup-And-Run): install, start, ports, history backup task
-- [Install and release](Contributing-Install-And-Release): the release package, tagging a release, downloading a pull request build
-- [Testing](Contributing-Testing): running the Python and frontend suites
-- [Repository layout](Contributing-Repository-Layout): folders, gitignored state, OpenSpec, how the wiki is organized
-- [Coding standards](Contributing-Coding-Standards): what "human-understandable" means here
-
-### Backend
-
-- [Data layer](Backend-Data-Layer): SQLite snapshot, projects, transcripts, live sessions, context
-- [History store](Backend-History-Store): durable history and the backup script
-- [API routes](Backend-API-Routes): the route table and server startup
-- [Security](Backend-Security): access token, local vs. remote, CSRF header
-- [Live sessions and prompts](Backend-Live-Sessions-And-Prompts): live snapshot, pending decisions, Remote mode
-- [Stats and queries](Backend-Stats-And-Queries): aggregation and filter/sort modules
-- [MCP server](Backend-MCP-Server): the `/api/mcp` endpoint, its tools, the message reader, MCP keys
-- [Logging](Backend-Logging): the log record, the request ID, `log_event`, redaction
-
-### Frontend
-
-- [API layer](Frontend-Api-Layer): stack, sign-in token, fetch client, query hooks
-- [Shell and theme](Frontend-Shell-And-Theme): app shell, viewport classes, theme tokens, local-only Settings page
-- [Shared components](Frontend-Shared-Components): responsive list, ButtonSelector, ConfirmDialog, formatting
-- [Overview page](Frontend-Overview-Page): charts and summary stats
-- [Sessions page](Frontend-Sessions-Page): Live and All pages, dialogs, prompts
-- [Projects page](Frontend-Projects-Page): project list, detail panel, delete
-- [Files page](Frontend-Files-Page): file-drop page, upload, single-use download links
-- [Terminals pages](Frontend-Terminals-Page): session list, terminal view, devices tab, device proofs
-
-### Services
-
-- [Gateway](Services-Gateway): LAN access through the Nginx container
-- [Hooks](Services-Hooks): toast hooks, relay hook, scheduled-task scripts
-- [Widget](Services-Widget): floating live-sessions widget, startup shortcut, process ownership
+Docs conventions are in [Coding standards](contributing-Coding-Standards).
 
 ## About the docs
 
+- [Glossary](Glossary)
 - [Writing the docs](Writing-The-Docs): page kinds, audience, readability rules, glossary and certainty labels
