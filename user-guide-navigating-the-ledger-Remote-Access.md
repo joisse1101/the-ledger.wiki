@@ -43,7 +43,8 @@ The choice resets to Tailscale each time you open the window. The certificate wa
 ## What you can do from the other device
 
 - See live sessions and answer their prompts. See [Live sessions](user-guide-navigating-the-ledger-Live-Sessions).
-- Browse the Overview, Manage Sessions and Manage Projects pages.
+- Browse the Overview, Manage Sessions and Manage Projects pages. A phone shows only Follow-ups of those two, from the row on Live.
+- Read your follow-ups, their trails and handover notes. Nothing there can be changed from the other device. See [Follow-ups](user-guide-navigating-the-ledger-Follow-Ups#on-another-device).
 - Use **Files** to send and fetch files. See [Files](user-guide-navigating-the-ledger-Files).
 
 You cannot delete sessions, projects or files, change Remote mode, switch auto-approve, open Settings or see the sign-in code. Those work only on the PC.
