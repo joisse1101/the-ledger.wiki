@@ -8,6 +8,7 @@
   - [Overview](user-guide-navigating-the-ledger-Overview)
   - [Live sessions](user-guide-navigating-the-ledger-Live-Sessions)
   - [All sessions](user-guide-navigating-the-ledger-All-Sessions)
+  - [Follow-ups](user-guide-navigating-the-ledger-Follow-Ups)
   - [Projects](user-guide-navigating-the-ledger-Projects)
   - [Files](user-guide-navigating-the-ledger-Files)
   - [Settings](user-guide-navigating-the-ledger-Settings)
@@ -38,6 +39,7 @@
   - [Shared components](contributing-frontend-Shared-Components)
   - [Overview page](contributing-frontend-Overview-Page)
   - [Sessions page](contributing-frontend-Sessions-Page)
+  - [Follow-ups page](contributing-frontend-Follow-Ups-Page)
   - [Projects page](contributing-frontend-Projects-Page)
   - [Files page](contributing-frontend-Files-Page)
 - Services
