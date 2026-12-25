@@ -22,6 +22,7 @@ The extras it can offer:
 - The desktop widget shortcut, with a choice to start it when you sign in to Windows. See [Desktop widget](user-guide-additional-services-Widget).
 - Toast hooks and chime hooks. See [Notifications](user-guide-additional-services-Notifications).
 - The relay hook, which lets the dashboard show and answer Claude's prompts. See [Live sessions](user-guide-navigating-the-ledger-Live-Sessions).
+- The `/handover` command, which lets an open session write its own handover. See [Follow-ups](user-guide-navigating-the-ledger-Follow-Ups).
 - A daily backup of your session history.
 
 ## Start the Ledger
